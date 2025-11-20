@@ -1,0 +1,18 @@
+{
+  "name": "gqfs",
+  "version": "0.0.1",
+  "description": "A utility module for handling common fs operations",
+  "repository": "git@github.com:goldfiction/gqfs.git",
+  "private": false,
+  "main": "app.js",
+  "node_version": "18.20.2",
+  "dependencies": {
+    "gqtest": "^0.0.19"
+  },
+  "scripts": {
+    "test": "coffee test.coffee",
+    "inst": "npm install --no-bin-links --omit=optional --ignore-scripts"
+  },
+  "author": "glidev5@gmail.com",
+  "license": "Apache-2"
+}
